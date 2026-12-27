@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FSData version="9.0">
+	<Airport ident="UKLQ" name="Kopanky" country="UKR" state="Ivano-Frankivsk" city="Kopanky" lat="49.06798561" lon="24.37498353" alt="283.34M">
+		<DeleteAirport deleteAllRunways="TRUE" deleteAllStarts="TRUE" deleteAllAprons="TRUE" deleteAllApronLights="TRUE" deleteAllTaxiways="TRUE" deleteAllFrequencies="TRUE" deleteAllHelipads="TRUE" deleteAllControlTowers="TRUE" deleteAllPaintedElements="TRUE" deleteAllTaxiwaySigns="TRUE" deleteAllJetways="TRUE" deleteAllBlastFences="TRUE" deleteAllBoundaryFences="TRUE" deleteAllLightSupports="TRUE" deleteAllVectorPlacement="TRUE" deleteAllProjectedMeshes="TRUE"/>
+		<Tower lat="49.06662125" lon="24.37310463" alt="292.49M"/>
+		<Runway lat="49.06755314" lon="24.37527980" alt="283.34M" surface="CONCRETE" heading="115.54" length="519.66M" width="30.00M" number="11" primaryDesignator="NONE" secondaryDesignator="NONE" excludeVegetationAround="TRUE" excludeBuildingAround="TRUE">
+			<Markings edges="TRUE" threshold="FALSE" fixedDistance="FALSE" touchdown="FALSE" dashes="TRUE" ident="TRUE" precision="FALSE" edgePavement="FALSE" singleEnd="FALSE" primaryClosed="FALSE" secondaryClosed="FALSE" primaryStol="FALSE" secondaryStol="FALSE"/>
+			<Lights edge="NONE" center="NONE"/>
+		</Runway>
+		<Aprons>
+			<Apron displayName="New Taxiway 3" surface="CONCRETE" drawSurface="TRUE" drawDetail="TRUE">
+				<Vertex lat="49.06787593" lon="24.37377242"/>
+				<Vertex lat="49.06786981" lon="24.37377737"/>
+				<Vertex lat="49.06785542" lon="24.37378814"/>
+				<Vertex lat="49.06783867" lon="24.37379865"/>
+				<Vertex lat="49.06782550" lon="24.37380278"/>
+				<Vertex lat="49.06780688" lon="24.37379950"/>
+				<Vertex lat="49.06779282" lon="24.37379407"/>
+				<Vertex lat="49.06779130" lon="24.37379318"/>
+				<Vertex lat="49.06778766" lon="24.37379114"/>
+				<Vertex lat="49.06778201" lon="24.37378799"/>
+				<Vertex lat="49.06777444" lon="24.37378380"/>
+				<Vertex lat="49.06776505" lon="24.37377861"/>
+				<Vertex lat="49.06775394" lon="24.37377247"/>
+				<Vertex lat="49.06774122" lon="24.37376546"/>
+				<Vertex lat="49.06772697" lon="24.37375760"/>
+				<Vertex lat="49.06771129" lon="24.37374897"/>
+				<Vertex lat="49.06769429" lon="24.37373962"/>
+				<Vertex lat="49.06767607" lon="24.37372959"/>
+				<Vertex lat="49.06765672" lon="24.37371895"/>
+				<Vertex lat="49.06763634" lon="24.37370775"/>
+				<Vertex lat="49.06761503" lon="24.37369603"/>
+				<Vertex lat="49.06759289" lon="24.37368387"/>
+				<Vertex lat="49.06757002" lon="24.37367130"/>
+				<Vertex lat="49.06754652" lon="24.37365839"/>
+				<Vertex lat="49.06752248" lon="24.37364519"/>
+				<Vertex lat="49.06749801" lon="24.37363175"/>
+				<Vertex lat="49.06747320" lon="24.37361813"/>
+				<Vertex lat="49.06744816" lon="24.37360438"/>
+				<Vertex lat="49.06742297" lon="24.37359055"/>
+				<Vertex lat="49.06739775" lon="24.37357670"/>
+				<Vertex lat="49.06737258" lon="24.37356289"/>
+				<Vertex lat="49.06734757" lon="24.37354916"/>
+				<Vertex lat="49.06732282" lon="24.37353558"/>
+				<Vertex lat="49.06729843" lon="24.37352219"/>
+				<Vertex lat="49.06727449" lon="24.37350905"/>
+				<Vertex lat="49.06725110" lon="24.37349622"/>
+				<Vertex lat="49.06722836" lon="24.37348374"/>
+				<Vertex lat="49.06720638" lon="24.37347168"/>
+				<Vertex lat="49.06718524" lon="24.37346009"/>
+				<Vertex lat="49.06716505" lon="24.37344901"/>
+				<Vertex lat="49.06714591" lon="24.37343851"/>
+				<Vertex lat="49.06712792" lon="24.37342864"/>
+				<Vertex lat="49.06711117" lon="24.37341945"/>
+				<Vertex lat="49.06709576" lon="24.37341100"/>
+				<Vertex lat="49.06708180" lon="24.37340334"/>
+				<Vertex lat="49.06706938" lon="24.37339652"/>
+				<Vertex lat="49.06705859" lon="24.37339061"/>
+				<Vertex lat="49.06704955" lon="24.37338565"/>
+				<Vertex lat="49.06704234" lon="24.37338170"/>
+				<Vertex lat="49.06703707" lon="24.37337881"/>
+				<Vertex lat="49.06703384" lon="24.37337703"/>
+				<Vertex lat="49.06703274" lon="24.37337643"/>
+				<Vertex lat="49.06692284" lon="24.37321569"/>
+				<Vertex lat="49.06683514" lon="24.37358531"/>
+				<Vertex lat="49.06699996" lon="24.37352470"/>
+				<Vertex lat="49.06700107" lon="24.37352529"/>
+				<Vertex lat="49.06700435" lon="24.37352703"/>
+				<Vertex lat="49.06700969" lon="24.37352986"/>
+				<Vertex lat="49.06701699" lon="24.37353374"/>
+				<Vertex lat="49.06702615" lon="24.37353860"/>
+				<Vertex lat="49.06703706" lon="24.37354439"/>
+				<Vertex lat="49.06704964" lon="24.37355106"/>
+				<Vertex lat="49.06706377" lon="24.37355856"/>
+				<Vertex lat="49.06707935" lon="24.37356683"/>
+				<Vertex lat="49.06709629" lon="24.37357582"/>
+				<Vertex lat="49.06711449" lon="24.37358548"/>
+				<Vertex lat="49.06713383" lon="24.37359575"/>
+				<Vertex lat="49.06715423" lon="24.37360657"/>
+				<Vertex lat="49.06717558" lon="24.37361790"/>
+				<Vertex lat="49.06719778" lon="24.37362968"/>
+				<Vertex lat="49.06722073" lon="24.37364186"/>
+				<Vertex lat="49.06724433" lon="24.37365439"/>
+				<Vertex lat="49.06726847" lon="24.37366720"/>
+				<Vertex lat="49.06729306" lon="24.37368025"/>
+				<Vertex lat="49.06731799" lon="24.37369348"/>
+				<Vertex lat="49.06734317" lon="24.37370684"/>
+				<Vertex lat="49.06736849" lon="24.37372028"/>
+				<Vertex lat="49.06739386" lon="24.37373374"/>
+				<Vertex lat="49.06741916" lon="24.37374717"/>
+				<Vertex lat="49.06744431" lon="24.37376052"/>
+				<Vertex lat="49.06746919" lon="24.37377373"/>
+				<Vertex lat="49.06749372" lon="24.37378674"/>
+				<Vertex lat="49.06751778" lon="24.37379951"/>
+				<Vertex lat="49.06754128" lon="24.37381198"/>
+				<Vertex lat="49.06756411" lon="24.37382410"/>
+				<Vertex lat="49.06758618" lon="24.37383582"/>
+				<Vertex lat="49.06760738" lon="24.37384707"/>
+				<Vertex lat="49.06762762" lon="24.37385781"/>
+				<Vertex lat="49.06764679" lon="24.37386798"/>
+				<Vertex lat="49.06766478" lon="24.37387753"/>
+				<Vertex lat="49.06768151" lon="24.37388641"/>
+				<Vertex lat="49.06769687" lon="24.37389457"/>
+				<Vertex lat="49.06771076" lon="24.37390194"/>
+				<Vertex lat="49.06772307" lon="24.37390847"/>
+				<Vertex lat="49.06773371" lon="24.37391412"/>
+				<Vertex lat="49.06774257" lon="24.37391883"/>
+				<Vertex lat="49.06774956" lon="24.37392254"/>
+				<Vertex lat="49.06775457" lon="24.37392520"/>
+				<Vertex lat="49.06775750" lon="24.37392676"/>
+				<Vertex lat="49.06775826" lon="24.37392716"/>
+				<Vertex lat="49.06776688" lon="24.37393333"/>
+				<Vertex lat="49.06778548" lon="24.37395576"/>
+				<Vertex lat="49.06779269" lon="24.37398056"/>
+				<Vertex lat="49.06779791" lon="24.37400692"/>
+				<Vertex lat="49.06779992" lon="24.37401919"/>
+			</Apron>
+			<Apron displayName="New Taxiway 2" surface="CONCRETE" drawSurface="TRUE" drawDetail="TRUE">
+				<Vertex lat="49.06646943" lon="24.37826492"/>
+				<Vertex lat="49.06601559" lon="24.37796988"/>
+				<Vertex lat="49.06587822" lon="24.37845608"/>
+				<Vertex lat="49.06613874" lon="24.37862562"/>
+				<Vertex lat="49.06613999" lon="24.37862065"/>
+				<Vertex lat="49.06614352" lon="24.37860673"/>
+				<Vertex lat="49.06614897" lon="24.37858531"/>
+				<Vertex lat="49.06615600" lon="24.37855788"/>
+				<Vertex lat="49.06616427" lon="24.37852589"/>
+				<Vertex lat="49.06617342" lon="24.37849082"/>
+				<Vertex lat="49.06618312" lon="24.37845414"/>
+				<Vertex lat="49.06619300" lon="24.37841731"/>
+				<Vertex lat="49.06620273" lon="24.37838180"/>
+				<Vertex lat="49.06621197" lon="24.37834908"/>
+				<Vertex lat="49.06622035" lon="24.37832062"/>
+				<Vertex lat="49.06622754" lon="24.37829788"/>
+				<Vertex lat="49.06623319" lon="24.37828234"/>
+				<Vertex lat="49.06623695" lon="24.37827546"/>
+				<Vertex lat="49.06625217" lon="24.37827359"/>
+				<Vertex lat="49.06626911" lon="24.37828492"/>
+				<Vertex lat="49.06627724" lon="24.37828983"/>
+				<Vertex lat="49.06629159" lon="24.37829900"/>
+				<Vertex lat="49.06631049" lon="24.37831131"/>
+				<Vertex lat="49.06633228" lon="24.37832563"/>
+				<Vertex lat="49.06635528" lon="24.37834084"/>
+				<Vertex lat="49.06637784" lon="24.37835581"/>
+				<Vertex lat="49.06639829" lon="24.37836941"/>
+				<Vertex lat="49.06641496" lon="24.37838052"/>
+				<Vertex lat="49.06642618" lon="24.37838801"/>
+				<Vertex lat="49.06643029" lon="24.37839076"/>
+			</Apron>
+			<Apron displayName="New Taxiway 4" surface="CONCRETE" drawSurface="TRUE" drawDetail="TRUE">
+				<Vertex lat="49.06692273" lon="24.37321633"/>
+				<Vertex lat="49.06671517" lon="24.37310174"/>
+				<Vertex lat="49.06662773" lon="24.37347075"/>
+				<Vertex lat="49.06683529" lon="24.37358534"/>
+			</Apron>
+		</Aprons>
+		<TaxiwayParking index="0" lat="49.06681257" lon="24.37323809" heading="109.0" radius="8.00M" type="RAMP_GA" name="PARKING" number="1"/>
+		<TaxiwayParking index="1" lat="49.06604664" lon="24.37842532" heading="294.4" radius="8.00M" type="RAMP_GA_SMALL" name="PARKING" number="2"/>
+	</Airport>
+</FSData>
